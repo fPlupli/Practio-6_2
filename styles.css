@@ -1,0 +1,13 @@
+section {
+    display: flex;
+    gap: 100px;
+}
+
+img {
+    width: 400px;
+    transition: scale .3s ease-in-out;
+}
+
+img:hover {
+    scale: 1.5;
+}

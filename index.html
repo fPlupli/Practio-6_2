@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="description" content="Ejemplo de Etiquetas Básicas de HTML">
+    <link rel="stylesheet" href="styles.css">
+    <title>Este es el Título del Documento</title> </head>
+<body>
+    <h1>¡Hola! &aacute; &eacute;</h1> <div>
+        <h2>Formatos de Texto y Jerarquía</h2>
+        
+        <p>
+            [cite_start]Aquí hay un texto en cursivas (<i>asd</i>) [cite: 68][cite_start], un texto tachado (<s>asd</s>) [cite: 70][cite_start], y un texto en negritas (<b>asd</b>)[cite: 67].
+            [cite_start]Y también un <span style="color: blue;">texto subrayado (<u>asd</u>)</span>. [cite: 69]
+        </p>
+
+        <p>
+            [cite_start]Texto con superíndice (X<sup>2</sup>) [cite: 74] [cite_start]y subíndice (H<sub>2</sub>O)[cite: 75].
+        </p>
+        
+        <h6>Nota al pie: <cite>La vida es bella</cite></h6> <address>
+            Escrito por Faustino en Montevideo, Uruguay.
+        </address>
+    </div>
+
+    <hr>
+    
+    <h2>Tipos de Listas</h2>
+    
+    <h3>Lista de Compras (type="square")</h3>
+    [cite_start]<ul type="square"> <li>Pan</li> [cite: 107]
+        [cite_start]<li>Leche</li> [cite: 107]
+        <li><span style="color: green;">Frutas</span></li> </ul>
+    
+    <h3>Pasos a seguir (type="A")</h3>
+    [cite_start]<ol type="A"> <li>Preparar</li> [cite: 107]
+        [cite_start]<li>Cocinar</li> [cite: 107]
+        [cite_start]<li>Servir</li> [cite: 107]
+    </ol>
+
+    <h3>Glosario de Términos</h3>
+    [cite_start]<dl> [cite: 78]
+        [cite_start]<dt>HTML</dt> [cite: 79]
+        [cite_start]<dd>HyperText Markup Language</dd> [cite: 80]
+        [cite_start]<dt>CSS</dt> [cite: 79]
+        [cite_start]<dd>Cascading Style Sheets</dd> [cite: 80]
+    </dl>
+    
+    <hr>
+
+    <h2>Contenido Organizado en Tabla</h2>
+    <table border="1" cellspacing="5"> <thead>
+            <tr>
+                [cite_start]<th colspan="3">Enlaces y Recursos</th> [cite: 109]
+            </tr>
+        </thead>
+        <tbody>
+            <tr>
+                <td>
+                    [cite_start]<a href="pag2.html" target="_blank">Página 2</a> [cite: 105]
+                </td>
+                <td>
+                    [cite_start]<a href="pag3.html">Página 3</a> [cite: 105]
+                </td>
+                <td>
+                    [cite_start]<a href="pag4.html">Página 4</a> [cite: 105]
+                </td>
+            </tr>
+            <tr>
+                <td>
+                    [cite_start]<img src="imagenes/azul.gif" alt="azul en gif" style="max-width: 100px; height: auto;" title="Azul GIF"> [cite: 104]
+                </td>
+                <td>
+                    [cite_start]<img src="imagenes/rojo.png" alt="rojo en png" style="max-width: 100px; height: auto;" title="Rojo PNG"> [cite: 104]
+                </td>
+                <td>
+                    [cite_start]<img src="imagenes/amarillo.jpg" alt="amarillo en jpg" style="max-width: 100px; height: auto;" title="Amarillo JPG"> [cite: 104]
+                </td>
+            </tr>
+        </tbody>
+    </table>
+</body>
+</html>
